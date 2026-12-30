@@ -1,12 +1,12 @@
 [project]
 name = "libpass"
-version = "1.9.6"
+version = "1.10.0"
 description = "Alias for passlib"
 readme = "README.md"
 requires-python = ">=3.9"
 license = "BSD-3-Clause"
 dependencies = [
-    "passlib==1.9.6",
+    "passlib==1.10.0",
 ]
 
 classifiers = [
